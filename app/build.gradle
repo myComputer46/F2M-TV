@@ -1,0 +1,27 @@
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.f2m.tv'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.f2m.tv'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.leanback:leanback:1.0.0'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}
